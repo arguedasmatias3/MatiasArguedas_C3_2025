@@ -57,39 +57,39 @@ public class Evaluacion1_MatiasArguedas {
            if (base < 922000){
                  gobierno=(base-0)*0;
                  salario=base-CCSS-gobierno-asociacion;
-                 JOptionPane.showMessageDialog(null,"Nombre completo del empleado:"+ nombre +" "+ apellido
-                +" La empresa deberá abonar a la CCSS el monto de " + CCSS + " por concepto de SEM y IVM"+
-                " La empresa deberá abonar al gobierno un monto de "+gobierno+" por concepto impuesto al salario"+
-                " Para la asociación de la empresa se le asigna un valor de: "+asociacion+
+                 JOptionPane.showMessageDialog(null," Nombre completo del empleado: "+ nombre+" " + apellido+"\n"
+                +" La empresa deberá abonar a la CCSS el monto de " + CCSS + " por concepto de SEM y IVM"+"\n"+
+                " La empresa deberá abonar al gobierno un monto de "+gobierno+" por concepto impuesto al salario"+"\n"+
+                " Para la asociación de la empresa se le asigna un valor de: "+asociacion+"\n"+
                 " El salario del empleado es de: "+salario);
                  
              }else if (base > 922000 && base < 1352000){
 
                   gobierno=(base-922000)*0.10;
                   salario=base-CCSS-gobierno-asociacion;
-                  JOptionPane.showMessageDialog(null," Nombre completo del empleado:"+ nombre+" " + apellido
-                +" La empresa deberá abonar a la CCSS el monto de " + CCSS + " por concepto de SEM y IVM"+
-                " La empresa deberá abonar al gobierno un monto de "+gobierno+" por concepto impuesto al salario"+
-                " Para la asociación de la empresa se le asigna un valor de: "+asociacion+
+                  JOptionPane.showMessageDialog(null," Nombre completo del empleado: "+ nombre+" " + apellido+"\n"
+                +" La empresa deberá abonar a la CCSS el monto de " + CCSS + " por concepto de SEM y IVM"+"\n"+
+                " La empresa deberá abonar al gobierno un monto de "+gobierno+" por concepto impuesto al salario"+"\n"+
+                " Para la asociación de la empresa se le asigna un valor de: "+asociacion+"\n"+
                 " El salario del empleado es de: "+salario);
                  
              }else if (base > 1352000 && base < 2373000){
 
                   gobierno=(base-1352000)*0.15;
                   salario=base-CCSS-gobierno-asociacion;
-                  JOptionPane.showMessageDialog(null,"Nombre completo del empleado:"+ nombre+" " + apellido
-                +" La empresa deberá abonar a la CCSS el monto de " + CCSS + " por concepto de SEM y IVM"+
-                " La empresa deberá abonar al gobierno un monto de "+gobierno+" por concepto impuesto al salario"+
-                " Para la asociación de la empresa se le asigna un valor de: "+asociacion+
+                  JOptionPane.showMessageDialog(null," Nombre completo del empleado: "+ nombre+" " + apellido+"\n"
+                +" La empresa deberá abonar a la CCSS el monto de " + CCSS + " por concepto de SEM y IVM"+"\n"+
+                " La empresa deberá abonar al gobierno un monto de "+gobierno+" por concepto impuesto al salario"+"\n"+
+                " Para la asociación de la empresa se le asigna un valor de: "+asociacion+"\n"+
                 " El salario del empleado es de: "+salario);
                   
              } else if (base > 2373000){
                  gobierno=(base-2373000)*0.20;
                  salario=base-CCSS-gobierno-asociacion;
-                 JOptionPane.showMessageDialog(null,"Nombre completo del empleado:"+ nombre+" " + apellido
-                +" La empresa deberá abonar a la CCSS el monto de " + CCSS + " por concepto de SEM y IVM"+
-                " La empresa deberá abonar al gobierno un monto de "+gobierno+" por concepto impuesto al salario"+
-                " Para la asociación de la empresa se le asigna un valor de: "+asociacion+
+                 JOptionPane.showMessageDialog(null," Nombre completo del empleado: "+ nombre+" " + apellido+"\n"
+                +" La empresa deberá abonar a la CCSS el monto de " + CCSS + " por concepto de SEM y IVM"+"\n"+
+                " La empresa deberá abonar al gobierno un monto de "+gobierno+" por concepto impuesto al salario"+"\n"+
+                " Para la asociación de la empresa se le asigna un valor de: "+asociacion+"\n"+
                 " El salario del empleado es de: "+salario);
              } 
                      
